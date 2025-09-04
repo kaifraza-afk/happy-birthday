@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>😏 Step 5 - Multiply by 5</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body class="step5-bg">
+  <!-- Floating Elements -->
+  <div class="floating-elements">
+    <div class="float-item">😏</div>
+    <div class="float-item">💰</div>
+    <div class="float-item">👑</div>
+    <div class="float-item">✨</div>
+    <div class="float-item">🎩</div>
+    <div class="float-item">💎</div>
+    <div class="float-item">🌟</div>
+    <div class="float-item">🎭</div>
+  </div>
+
+  <!-- Magic Particles -->
+  <div class="magic-particles"></div>
+
+  <!-- Suneo Character -->
+  <div class="suneo-character">😏</div>
+  
+  <!-- Character Speech -->
+  <div class="character-speech">
+    "Now multiply by 5! This is getting fancy, just like my expensive gadgets! Show off time! ✨"
+  </div>
+
+  <div class="creative-container">
+    <div class="title-wrapper">
+      <h1 class="magic-title">
+        <span class="word">😏</span>
+        <span class="word">Step</span>
+        <span class="word">5</span>
+        <span class="word">👑</span>
+      </h1>
+      <div class="subtitle">Suneo's fancy multiplication!</div>
+    </div>
+
+    <div class="magic-card">
+      <div class="card-glow"></div>
+      <div class="card-content">
+        <div class="instruction-text">
+          <span class="highlight">Multiply the result by 5.</span><br>
+          <small>🔢 Take your current number and multiply it by 5!</small>
+        </div>
+        
+        <div class="brain-animation">
+          <div class="brain">🧮</div>
+          <div class="thought-bubbles">
+            <div class="bubble">×5️⃣</div>
+            <div class="bubble">😏</div>
+            <div class="bubble">💰</div>
+          </div>
+        </div>
+        
+        <button class="magic-button" onclick="goToStep6()">
+          <span class="button-text">Fancy! Continue!</span>
+          <div class="button-sparkles">
+            <span>😏</span>
+            <span>💰</span>
+            <span>👑</span>
+            <span>✨</span>
+          </div>
+        </button>
+      </div>
+    </div>
+
+    <div class="progress-container">
+      <div class="progress-bar">
+        <div class="progress-fill" style="width: 71.5%;"></div>
+      </div>
+      <div class="step-indicator">Step 5 of 7</div>
+    </div>
+  </div>
+
+  <script>
+    // Create magical particles
+    function createParticle() {
+      const particles = ['😏', '💰', '👑', '✨', '💎'];
+      const particle = document.createElement('div');
+      particle.classList.add('particle');
+      particle.innerHTML = particles[Math.floor(Math.random() * particles.length)];
+      particle.style.left = Math.random() * 100 + '%';
+      particle.style.animationDuration = (Math.random() * 3 + 2) + 's';
+      document.querySelector('.magic-particles').appendChild(particle);
+      
+      setTimeout(() => particle.remove(), 5000);
+    }
+    setInterval(createParticle, 450);
+  </script>
+  <script src="script1.js"></script>
+</body>
+</html>

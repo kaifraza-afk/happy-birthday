@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🤖💕 DOB Trick - Step 6</title>
+  <link rel="stylesheet" href="style1.css" />
+</head>
+<body class="step6-bg">
+  <!-- Floating Elements -->
+  <div class="floating-elements">
+    <div class="float-item">🤖</div>
+    <div class="float-item">💕</div>
+    <div class="float-item">🎀</div>
+    <div class="float-item">🌸</div>
+    <div class="float-item">✨</div>
+    <div class="float-item">🔮</div>
+    <div class="float-item">🎵</div>
+    <div class="float-item">💫</div>
+  </div>
+
+  <!-- Magic Particles -->
+  <div class="magic-particles"></div>
+
+  <!-- Dorami Character -->
+  <div class="dorami-character">🤖💕</div>
+  
+  <!-- Character Speech -->
+  <div class="character-speech">
+    "Now add a zero at the end! Like magic! If you have 234, it becomes 2340! I'm smarter than my brother! 💕"
+  </div>
+
+  <div class="creative-container">
+    <div class="title-wrapper">
+      <h1 class="magic-title">
+        <span class="word">🤖</span>
+        <span class="word">Step</span>
+        <span class="word">6</span>
+        <span class="word">💕</span>
+      </h1>
+      <div class="subtitle">Dorami's precise calculation!</div>
+    </div>
+
+    <div class="magic-card">
+      <div class="card-glow"></div>
+      <div class="card-content">
+        <div class="instruction-text">
+          <span class="highlight">Put one zero at the end of the number</span><br>
+          <small>🔢 Example: 234 becomes 2340, 56 becomes 560</small>
+        </div>
+        
+        <div class="brain-animation">
+          <div class="brain">🧮</div>
+          <div class="thought-bubbles">
+            <div class="bubble">+0️⃣</div>
+            <div class="bubble">🤖</div>
+            <div class="bubble">💕</div>
+          </div>
+        </div>
+        
+        <button class="magic-button" onclick="goToStep7()">
+          <span class="button-text">Perfect! Almost There!</span>
+          <div class="button-sparkles">
+            <span>🤖</span>
+            <span>💕</span>
+            <span>🎀</span>
+            <span>✨</span>
+          </div>
+        </button>
+      </div>
+    </div>
+
+    <div class="progress-container">
+      <div class="progress-bar">
+        <div class="progress-fill" style="width: 85.8%;"></div>
+      </div>
+      <div class="step-indicator">Step 6 of 7</div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <script>
+    // Create magical particles
+    function createParticle() {
+      const particles = ['🤖', '💕', '🎀', '🌸', '✨'];
+      const particle = document.createElement('div');
+      particle.classList.add('particle');
+      particle.innerHTML = particles[Math.floor(Math.random() * particles.length)];
+      particle.style.left = Math.random() * 100 + '%';
+      particle.style.animationDuration = (Math.random() * 3 + 2) + 's';
+      document.querySelector('.magic-particles').appendChild(particle);
+      
+      setTimeout(() => particle.remove(), 5000);
+    }
+    setInterval(createParticle, 400);
+
+    setTimeout(() => {
+      confetti({
+        particleCount: 120,
+        spread: 80,
+        origin: { y: 0.6 },
+        colors: ['#ff1493', '#ff69b4', '#ffb6c1']
+      });
+    }, 700);
+  </script>
+  <script src="script1.js"></script>
+</body>
+</html>

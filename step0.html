@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🎂 Birthday Magic - Step 0</title>
+  <link rel="stylesheet" href="style1.css" />
+  <style>
+    /* Step 0 - Enhanced Magic Theme with Colorful Background */
+    .creative-step0-bg {
+      background: linear-gradient(45deg, #ff6b9d, #c44569, #6c5ce7, #a29bfe, #ff6b9d);
+      background-size: 400% 400%;
+      animation: magicGradient 8s ease infinite;
+      overflow: hidden;
+      position: relative;
+    }
+
+    @keyframes magicGradient {
+      0%, 100% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+    }
+  </style>
+</head>
+<body class="creative-step0-bg">
+  <!-- Floating Elements -->
+  <div class="floating-elements">
+    <div class="float-item cake">🎂</div>
+    <div class="float-item balloon">🎈</div>
+    <div class="float-item star">⭐</div>
+    <div class="float-item gift">🎁</div>
+    <div class="float-item party">🎉</div>
+    <div class="float-item candle">🕯️</div>
+    <div class="float-item heart">💖</div>
+    <div class="float-item sparkle">✨</div>
+  </div>
+  <!-- Magic Particles -->
+  <div class="magic-particles"></div>
+  <!-- Main Container -->
+  <div class="creative-container">
+    <!-- Animated Title -->
+    <div class="title-wrapper">
+      <h1 class="magic-title">
+        <span class="word">🔮</span>
+        <span class="word">Birthday</span>
+        <span class="word">Magic</span>
+        <span class="word">✨</span>
+      </h1>
+      <div class="subtitle">I can read your mind and guess your birthday!</div>
+    </div>
+    <!-- Interactive Card -->
+    <div class="magic-card">
+      <div class="card-glow"></div>
+      <div class="card-content">
+        <div class="instruction-text">
+          <span class="highlight">Step 0:</span><br>
+          Think of your date of birth
+        </div>
+       
+        <!-- Animated Brain -->
+        <div class="brain-animation">
+          <div class="brain">🧠</div>
+          <div class="thought-bubbles">
+            <div class="bubble">💭</div>
+            <div class="bubble">💭</div>
+            <div class="bubble">💭</div>
+          </div>
+        </div>
+        <!-- Interactive Button -->
+        <button class="magic-button" onclick="goToStep1()">
+          <span class="button-text">Ready? Let's Begin!</span>
+          <div class="button-sparkles">
+            <span>✨</span>
+            <span>⭐</span>
+            <span>🌟</span>
+            <span>💫</span>
+          </div>
+        </button>
+      </div>
+    </div>
+    <!-- Progress Indicator -->
+    <div class="progress-container">
+      <div class="progress-bar">
+        <div class="progress-fill" style="width: 14.3%;"></div>
+      </div>
+      <div class="step-indicator">Step 0 of 7</div>
+    </div>
+  </div>
+  <!-- Confetti Animation -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+ 
+  <script>
+    // Create magical particles
+    function createParticle() {
+      const particles = ['✨', '🌟', '💫', '⭐', '🎆'];
+      const particle = document.createElement('div');
+      particle.classList.add('particle');
+      particle.innerHTML = particles[Math.floor(Math.random() * particles.length)];
+      particle.style.left = Math.random() * 100 + '%';
+      particle.style.animationDuration = (Math.random() * 3 + 2) + 's';
+      document.querySelector('.magic-particles').appendChild(particle);
+     
+      setTimeout(() => particle.remove(), 5000);
+    }
+    // Create particles continuously
+    setInterval(createParticle, 400);
+    // Initial confetti burst
+    setTimeout(() => {
+      confetti({
+        particleCount: 100,
+        spread: 70,
+        origin: { y: 0.6 },
+        colors: ['#ff6b9d', '#c44569', '#f8b500', '#6c5ce7', '#a29bfe']
+      });
+    }, 500);
+    // Button hover effect
+    document.querySelector('.magic-button').addEventListener('mouseenter', () => {
+      confetti({
+        particleCount: 30,
+        spread: 45,
+        origin: { y: 0.8 },
+        colors: ['#ff6b9d', '#c44569', '#f8b500']
+      });
+    });
+  </script>
+ 
+  <script src="script1.js"></script>
+</body>
+</html>
